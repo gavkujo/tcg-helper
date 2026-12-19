@@ -1,0 +1,39 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node / Vite
+app/node_modules/
+app/dist/
+app/.vite/
+
+# Local data — never commit these
+ledger/*.sqlite
+ledger/*.sqlite-wal
+ledger/*.sqlite-shm
+raw/*
+!raw/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Future Tauri (when we re-add the desktop shell)
+app/src-tauri/target/
+
+# Personal activity feed (mirrors the real ledger)
+wiki/log.md
+
+# Scratch scripts and scraped data dumps
+backend/explore_*.py
+backend/test_glaceon*.py
+backend/packmagik_price_history.json
+backend/packmagik_rsc_dump.txt
+
+# Personal wiki content: only the explanation is committed
+wiki/*
+!wiki/README.md
